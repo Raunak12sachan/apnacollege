@@ -1,2 +1,4 @@
 # apnacollege
-This is my first git repository. Author- Raunak Sachan
+This is my first git repository. 
+<br>
+Author- Raunak Sachan
